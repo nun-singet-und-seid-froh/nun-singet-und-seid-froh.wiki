@@ -1,4 +1,4 @@
-% Eingabestandards Version 1.0
+<!-- % Eingabestandards Version 1.0 -->
 
 Dies sind die Standards, nach denen Dateien für *Nun singet und seid froh* eingegeben werden. Davon zu unterscheiden sind die eigens dargelegten *Editionsrichtlinien*, die klären, welchen Kriterien das fertige Notenbild genügen soll. Die Einhaltung der hier dargelegten Eingabestandards ist aus zwei Gründen essentiell wichtig für die Zusammenarbeit an der Edition:
 
@@ -8,25 +8,28 @@ Dies sind die Standards, nach denen Dateien für *Nun singet und seid froh* eing
 
 Darüber hinaus reduzieren sie die Fehleranfälligkeit der Eingabe.
 
-Um mit der Eingabe von Noten anfangen zu können, ist es noch nicht notwendig, dass Du Dir die komplett durchliest. Hier werden zum Teil auch sehr spezielle Fragen geklärt, die nur selten auftauchen. Die Standards zur Ordnerstruktur, zur Verwendung der Templates und zur Eingabe der voices.aly und lyrix.aly solltest Du Dir aber in jedem Fall vergegenwärtigen. 
+Um mit der Eingabe von Noten anfangen zu können, ist es noch nicht notwendig, dass Du Dir die komplett durchliest. Hier werden zum Teil auch sehr spezielle Fragen geklärt, die nur selten auftauchen. Die Standards zur Ordnerstruktur, zur Verwendung der Templates und zur Eingabe der `voices.aly` und `lyrix.aly` solltest Du Dir aber in jedem Fall vergegenwärtigen. 
 
 # Ordnerstruktur
 Jedes musikalische Werk einen eigenen Ordner, der seinerseits im Ordner *works* abgelegt ist. Die Benennung des Im Ordner liegen alle Dateien, die für die benötigt werden: 
 
-+ score.ly - Diese Datei enthält das "Skelett" des Satzes, also die Anzahl, Anordnung und Namen der Stimmen. Durch Komipilierung dieser Datei mit LilyPond entstehen die pdf- und midi-Dateien, die wir letztlich veröffentlichen.
-+ voices.aly - Diese Datei enthält alle Informationen zu den einzelnen Stimmen.
-+ lyrix.aly - Diese Datei enthält alle Informationen zum Text 
-+ meta.aly - Diese Datei enthält die Metadaten des Werkes. Dazu zählen Titel, Komponist\*in, Textdichter\*in,, aber auch Daten, die später in der, wie etwa 
-+ wikify.py - Diese in der Programmiersprache python erzeugt die Wikiseite für das Werk.
-+ make - Diese Datei enthält die Anweisungen (für den Computer), nach denen die Kompilationsschritte ausgeführt werden.
++ `score.ly` - Diese Datei enthält das "Skelett" des Satzes, also die Anzahl, Anordnung und Namen der Stimmen. Durch Komipilierung dieser Datei mit LilyPond entstehen die pdf- und midi-Dateien, die wir letztlich veröffentlichen.
++ `voices.aly` - Diese Datei enthält alle Informationen zu den einzelnen Stimmen.
++ `lyrix.aly` - Diese Datei enthält alle Informationen zum Text 
++ `meta.aly` - Diese Datei enthält die Metadaten des Werkes. Dazu zählen Titel, Komponist\*in, Textdichter\*in,, aber auch Daten, die später in der, wie etwa 
++ `wikify.py` - Diese in der Programmiersprache python erzeugt die Wikiseite für das Werk.
++ `Makefile` - Diese Datei enthält die Anweisungen (für den Computer), nach denen die Kompilationsschritte ausgeführt werden.
 
-Die Dateiendng *.ly kennzeichnet Lilypond-Dateien, die Endung *.aly steht für "auxiliary lilypondfile"; damit werden solche Dateien bezeichnet, die zwar Lilypond-Code enthalten, aber nicht separat kompiliert werden (sondern letztlich in score.ly eingebunden werden)
+Die Dateiendng `*.ly` kennzeichnet Lilypond-Dateien, die Endung `*.aly` steht für "auxiliary lilypondfile"; damit werden solche Dateien bezeichnet, die zwar Lilypond-Code enthalten, aber nicht separat kompiliert werden (sondern letztlich in `score.ly` eingebunden werden)
 
 # Die Richtlinien bei der Eingabe der Daten
-Wenn ein neues Werk gestartet wird, werden *alle* Dateien aus vorgefertigten Formatvorlagen, sog. *Templates* erstellt. ist für ein musikalisches Werk noch kein passendes Template vorhanden, muss es erstellt werden. (Wie das geht, steht weiter unten; Mit dem Voranschreiten der Edition werden aber die Fälle, in denen das nötig wird, immer seltener werden.) Nur in äußerst seltenen Ausnahmefällen - wenn wir davon ausgehen, dass das zu erstellende Template ein Unikat wäre - verzichten wir auf die Erstellung eines Templates. 
+
+Wenn ein neues Werk gestartet wird, werden *alle* Dateien aus vorgefertigten Formatvorlagen, sog. *Templates* erstellt. Ist für ein musikalisches Werk noch kein passendes Template vorhanden, muss es erstellt werden. (Wie das geht, steht weiter unten; Mit dem Voranschreiten der Edition werden aber die Fälle, in denen das nötig wird, immer seltener werden.) Nur in äußerst seltenen Ausnahmefällen – wenn wir davon ausgehen, dass das zu erstellende Template ein Unikat wäre – verzichten wir auf die Erstellung eines Templates. 
 
 ## score.ly
+
 Die score.ly wird im Wesentlichen unverändert aus dem Template übernommen. Entscheidend ist hier vor Allem die Auswahl des richtigen Templates, die sich nach den musikalischen Gegebenheiten des Werks richtet. Die Templates sind nach verschiedenen Kriterien differenziert:
+
 1. Anzahl und Art der Stimmen, also etwa:
 	+ SATB für den vierstimmigen gemischten Chor
 	+ SSAATTBB für den achtstimmigen gemischten Chor
@@ -44,6 +47,7 @@ Die score.ly wird im Wesentlichen unverändert aus dem Template übernommen. Ent
  
 
 ## Trennung der Informationen
+
 1. Die Melodie- und die Stil- (Artikulation und Dynamik) Informationen jeder Stimme werden in separaten Variablen in der Datei *voices.aly* abgelegt. Diese Variablen werden nach dem Schema *\<STIMMNAME\>\_tune* und *\<STIMMNAME\>\_style* benannt, also etwa *tenii_tune* für die Melodie des zweiten Tenors.
 
 2. Die Melodie- und Stilinformationen werden in der Variable *<STIMMNAME>_voice* zusammengeführt, exemplarisch für den Tenor 2:
@@ -67,7 +71,7 @@ Die score.ly wird im Wesentlichen unverändert aus dem Template übernommen. Ent
 # Der Aufbau der einzelnen Dateien - Erstellung von Templates
 # Präambel
 
-Jede lilypond-Datei (*.ly, *.aly) beginnt mit folgendem Text:
+Jede lilypond-Datei (`*.ly`, `*.aly`) beginnt mit folgendem Text:
 
 		%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 		%   	Nun singet und seid froh    %
@@ -94,17 +98,13 @@ Die Informationen werden in verschiedenen Variablen in *voices.aly* und *lyrix.a
 
  
 ## meta.aly
-Die Datei meta.aly hat in jedem Template unverändert folgenden Inhalt:
 
+Die Datei `meta.aly` hat in jedem Template unverändert folgenden Inhalt:
 
-## make
-Die make-Datei wird nicht verändert.
+## Makefile
+
+Das `Makefile` ist ein symbolischer Link auf das allgemeine Makefile. Ein spezifisches Makefile soll nur in besonders komplizierten Fällen verwendet werden.
 
 ## wikify.py
-Die wikify.py wird nicht verändert.
 
-
-
-
-
-
+Die `wikify.py` wird nicht verändert.
