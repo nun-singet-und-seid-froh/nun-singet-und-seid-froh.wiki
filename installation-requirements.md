@@ -2,25 +2,25 @@ This pages explains which programmes are needed to effectively contribute to nun
 
 In the process from entering the notes into your computer to the publication of the sheet in the MediaWiki of www.nun-singet-und-seid-froh.info a few different programmes work together to make the job most convenient. A short description might give you a rough idea of this process and of the functions of each programme:
 
-#typesetting
+**1. typesetting**
 The basic needs of our edition - the typesetting of the notes - are fulfilled by [LilyPond](www.lilypond.org). Lilypond is a text-based which produces the pdf and the midi files we publish in the end. To , we reccommend to use the editor [Frescobaldi](www.frescobaldi.org). It is relatively convenient and open to be extended by snippets written in Python (a programming language).
 
-#writing commentaries
+**2. writing commentaries**
 For writing commentaries we use LaTex. When we want to publish a score with commentaries we use lilypond-book to integrate the LilyPond output in LaTex.
 
-#publishing
+**3. publishing**
 For building the sheets with Lilypond from a bunch of different input files and for nameing the output-files in a standardized way we use [make](https://www.gnu.org/software/make/).
 
 For publishing the files we have written a small Python-script that produces a standardized output we use to write the MediaWiki-entry. (it automatically produces the infobox and the category links) So if you want to collaborate by publishing finished sheets of music you need to install [Python](www.python.org)
 
-#coordinating the collaboration
+**4. coordinating the collaboration**
 As you already found out the whole work preparing the publication is coordinated using the version control system [git](www.git-scm.com) on [github](www.github.com). That is why you need a github-account.
 
 #installation guide
 ##minimum requirements
 1. download and install **LilyPond** from [http://www.lilypond.org/download.html](http://www.lilypond.org/download.html), at least version 2.18.2
-2. download and install **git** from (https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)[https://git-scm.com/book/en/v1/Getting-Started-Installing-Git]
-3. create a **GitHub** account at (https://github.com/join)[https://github.com/join]
+2. download and install **git** from [https://git-scm.com/book/en/v1/Getting-Started-Installing-Git](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)
+3. create a **GitHub** account at [https://github.com/join](https://github.com/join)
 
 ##additional programmes
 ###for easy input (strongly recommended)
@@ -33,4 +33,4 @@ If you have been creating scores with LilyPond before and if you know a way whic
 
 ###for publishing pieces (not necessary if you just start contributing to the project)
 + download and install **make** from [https://www.gnu.org/software/make/](https://www.gnu.org/software/make/)
-+ download and install **Python**, version 2.x, from (https://www.python.org/downloads/)[https://www.python.org/downloads/]
++ download and install **Python**, version 2.x, from [https://www.python.org/downloads/](https://www.python.org/downloads/)
