@@ -6,12 +6,12 @@ Adding a new piece to the repository needs the following steps:
 3. **Chose the suitable template** from templates. If you do not know which template to choose, follow the guide [Which template shall I use?|Which template shall I use?]. Copy the template files into the directory of the piece you created in step 2
 4. **Enter** the lyrics, the voices and the meta-data of the piece following the corresponding conventions.
 5. When you are ready and think that your draft has reached a status that others should contribute (by proofreading, for example), commit your changes:
-+ assure that you are in the branch of the piece you created in step 1 (by typing ```git status```). If that is the case, the files in the directory of the new piece are supposed to be listed in red.
-+ in a terminal move into the directory of the piece
-+ type ```git add .```
-+ with ```git status``` check whether the correct files were added to the commit - now they are supposed to be listed in green
-+ commit the new files with ```git commit```, as commit message write ```added score Name Of The Piece by Composer```
-+ push your commit to the remote repository by typing ```git push```
-+ (optionally) switch to master-branch: ```git checkout master```
+ * assure that you are in the branch of the piece you created in step 1 (by typing ```git status```). If that is the case, the files in the directory of the new piece are supposed to be listed in red.
+ *in a terminal move into the directory of the piece
+ *type ```git add .```
+ *with ```git status``` check whether the correct files were added to the commit - now they are supposed to be listed in green
+ *commit the new files with ```git commit```, as commit message write ```added score Name Of The Piece by Composer```
+ *push your commit to the remote repository by typing ```git push --set-upstream origin NAME-OF-THE-BRANCH```
+ *(optionally) switch to master-branch: ```git checkout master```
 
 If you have questions concerning any of these steps, it's a good idea to consult the (git user manual)[https://git-scm.com/docs/user-manual.html]
