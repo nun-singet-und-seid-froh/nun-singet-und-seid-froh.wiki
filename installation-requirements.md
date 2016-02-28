@@ -16,21 +16,22 @@ For publishing the files we have written a small Python-script that produces a s
 **4. coordinating the collaboration**
 As you already found out the whole work preparing the publication is coordinated using the version control system [git](www.git-scm.com) on [github](www.github.com). That is why you need a github-account.
 
-#installation guide
-##minimum requirements
-1. download and install **LilyPond** from [http://www.lilypond.org/download.html](http://www.lilypond.org/download.html), at least version 2.18.2
-2. download and install **git** from [https://git-scm.com/book/en/v1/Getting-Started-Installing-Git](https://git-scm.com/book/en/v1/Getting-Started-Installing-Git)
-3. create a **GitHub** account at [https://github.com/join](https://github.com/join)
+##installation guide
+###minimum requirements
+1. download and install **LilyPond** from http://www.lilypond.org/download.html, at least version 2.18.2
+2. download and install **git** from https://git-scm.com/book/en/v1/Getting-Started-Installing-Git
+3. create a **GitHub** account at https://github.com/join
+4. download and install the **Garamond EB** font from https://bitbucket.org/georgd/eb-garamond/downloads
 
-##additional programmes
-###for easy input (strongly recommended)
+###additional programmes
+####for easy input (strongly recommended)
 If you have been creating scores with LilyPond before and if you know a way which is more convenient to you than using Frescobaldi you do not have to use Frescobaldi. In any other case we strongly recommend to use Frescobaldi.
 
 + download and install **Frescobaldi** from [http://frescobaldi.org/download](http://frescobaldi.org/download)
 
-###for writing commentaries
+####for writing commentaries
 + download and install **LaTex** following a link at [https://latex-project.org/ftp.html](https://latex-project.org/ftp.html)
 
-###for publishing pieces (not necessary if you just start contributing to the project)
+####for publishing pieces (not necessary if you just start contributing to the project)
 + download and install **make** from [https://www.gnu.org/software/make/](https://www.gnu.org/software/make/)
 + download and install **Python**, version 2.x, from [https://www.python.org/downloads/](https://www.python.org/downloads/)
