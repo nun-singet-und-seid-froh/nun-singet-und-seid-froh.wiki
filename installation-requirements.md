@@ -21,7 +21,8 @@ As you already found out the whole work preparing the publication is coordinated
 1. download and install **LilyPond** from http://www.lilypond.org/download.html, at least version 2.18.2
 2. download and install **git** from https://git-scm.com/book/en/v1/Getting-Started-Installing-Git
 3. create a **GitHub** account at https://github.com/join
-4. download and install the **Garamond EB** font from https://bitbucket.org/georgd/eb-garamond/downloads
+4. **clone our repository** by following the description at https://help.github.com/articles/cloning-a-repository/
+5. download and install the **Garamond EB** font from https://bitbucket.org/georgd/eb-garamond/downloads
 
 ###additional programmes
 ####for easy input (strongly recommended)
