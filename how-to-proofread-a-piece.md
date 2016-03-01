@@ -15,7 +15,7 @@ If you found the branch the piece is committed to, execute the following steps:
 4. Fetch the contents of the branch with `git pull`.
 5. Do the edits you want to do (in Frescobaldi or any editor you prefer).
 6. Before committing the changes, check whether you are on the correct branch (and didn't switch in between) with `git status`.
-7. When you are in the directory of the piece Commit the changes with git `add .`.
+7. When you are in the directory of the piece commit the changes with git `add .` and `got commit`.
 8. In the now opening text file describe the your changes.
 9. Push your edits with `git push`.
 
