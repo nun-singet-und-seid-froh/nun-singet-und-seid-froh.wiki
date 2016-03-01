@@ -1,0 +1,9 @@
+**[Home](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki)**
+
+**Getting Started**
++ [installation requirements](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/installation-requirements)
++ [how to add a new piece](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/how-to-add-a new-piece)
++ [how to proofread a piece](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/how-to-proofread-a-piece)
+
+**[the structure of the code](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/the-structure-of-the-code)**
+
