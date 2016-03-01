@@ -11,7 +11,7 @@ The ideal output of a translation consists of:
 
 The first 5 texts are supposed to be presented as an [interlinear translation](https://en.wikipedia.org/wiki/Interlinear_gloss) which we enter in a standardized format, as *.ilf.
 
-## rules to take care of
+## rules to take into account
 Before you write a translation, read the following documents:
 
 + [conventions concerning interlinear translations](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/blob/master/conventions/conventions%20concerning%20interlinear%20translations.md)
