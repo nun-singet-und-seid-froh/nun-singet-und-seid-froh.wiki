@@ -1,4 +1,4 @@
-#local and global LilyPond-files
+##local and global LilyPond-files
 
 The core of every piece is the file *score.ly* This file is something like the skeleton of the sheet. It determines how many voices are in the score, which clef they use, how they are named and how many different midi-files shall be produced. This skeleton is filled with "content" information the *score.ly* fetches ("includes") from other files. It assembles these information to build the score (and the midi-files) we publish at www.nun-singet-und-seid-froh.info. To this end the *score.ly* includes some other files, which have the filename-extension *.ily* (the *i* stands for "include"):
 
@@ -17,7 +17,7 @@ But these information are not sufficient for building the sheets of music we pro
 
 These files are needed in every score.ly and that's why they are stored globally in the *include*-folder of our git.
 
-# the directory-structure of the git
+## the directory-structure of the git
 When you are on the start page of our git, you see different folders:
  * scores
  * include
