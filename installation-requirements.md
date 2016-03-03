@@ -18,10 +18,10 @@ As you already found out the whole work preparing the publication is coordinated
 
 ##installation guide
 ###minimum requirements
-1. download and install **LilyPond** from http://www.lilypond.org/download.html, at least version 2.18.2
+1. download and install **LilyPond** from http://www.lilypond.org/download.html, at least version 2.19.22
 2. download and install **git**
     - for Windows you can use GitHub Desktop: https://desktop.github.com/
-    - on linux use your package manager to install `git` e. g. `sudo apt-get install git`. Afterwards configure git  according to https://help.github.com/articles/set-up-git/
+    - on Linux use your package manager to install `git` e. g. `sudo apt-get install git`. Afterwards configure git  according to https://help.github.com/articles/set-up-git/
 3. create a **GitHub** account at https://github.com/join
 4. **clone our repository** by following the description at https://help.github.com/articles/cloning-a-repository/
 5. download and install the **Garamond EB** font from https://bitbucket.org/georgd/eb-garamond/downloads
@@ -32,7 +32,7 @@ If you have been creating scores with LilyPond before and if you know a way whic
 
 + download and install **Frescobaldi** from [http://frescobaldi.org/download](http://frescobaldi.org/download)
 
-####for writing commentaries
+####for writing commentaries (including translations)
 + download and install **LaTex** following a link at [https://latex-project.org/ftp.html](https://latex-project.org/ftp.html)
 
 ####for publishing pieces (not necessary if you just start contributing to the project)
