@@ -34,3 +34,40 @@ To activate elastic tabstops, take the following steps:
 5. In the now opening frame click "Languages" and then "default"
 6. change the line `elastic-tabstops	= false` to `elastic-tabstops	= true`
 7. To make tabs`tops visible in the editor - which is very helpful for entering .ilf - change the line below from `show-tabs	= false` into `show-tabs	= true
+
+## an example of a interlinear translation
+The following example shows the interlinear translation of *In dulci jubilo*. The are tabs. The screenshot shows the file in an editor (CodeBrowser) using elastic tabstops.
+```
+original german-latin normalsize
+german sans 
+english sans italics
+
+In	dulci	jubilo!#
+in	süßem	Jubel
+in	sweet	jubilance
+
+Nun	singet	und	seid froh#
+Nun	singet	und	seid froh
+Now	sing	and	rejoice
+
+Unsers	Herzens	Wonne#
+Unsers	Herzens	Wonne
+Our	heart's	pleasance, delight
+
+liegt	in	praesepio#
+liegt	in	der Krippe
+lies	in	the manger
+
+und	leuchtet	als	die	Sonne#
+und	leuchtet	wie	die	Sonne
+and	shines	as	the	sun
+
+matris	in	gremio#
+der Mutter	im	Schoß
+of the mother	in	womb
+
+Alpha	es	et	O!#
+Alpha	du bist	und	O
+Alpha	you are	and	O
+```
+![Screenshot of an ilf in CodeBrowser](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/blob/master/tools/ilf-example.png)
