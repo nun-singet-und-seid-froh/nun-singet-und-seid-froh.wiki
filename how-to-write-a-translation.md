@@ -21,4 +21,16 @@ Before you write a translation, read the following documents:
 and assure that your input meets the rules described in those files.
 
 ## practical hints
-For writing ilf-files we recommend to use an editor that works with elastic tabstops (though this is not *absolutely* necessary). One such  - which is available for Windows, Linux and Mac, is the editor [jedit](http://www.jedit.org/), which you can download at http://jedit.org/index.php?page=download. How elastic tabstops are activated in jedit, is described at http://jedit.org/users-guide/indent.html
+For writing ilf-files we recommend to use an editor that works with elastic tabstops (though this is not *absolutely* necessary). 
+On Linux you can use [jedit](http://www.jedit.org/), which you can download at http://jedit.org/index.php?page=download. How elastic tabstops are activated in jedit, is described at http://jedit.org/users-guide/indent.html
+
+On Windows you can use CodeBrowser which you can download at http://tibleiz.net/code-browser/download.html
+To activate elastic tabstops, take the following steps:
+
+1. Open CodeBrowser
+2. In the main menu go on "View"
+3. In the dropdown menu click "Options"
+4. In the now opening frame on the left side click "global-options.cbc"
+5. In the now opening frame click "Languages" and then "default"
+6. change the line `elastic-tabstops	= false` to `elastic-tabstops	= true`
+7. To make tabs`tops visible in the editor - which is very helpful for entering .ilf - change the line below from `show-tabs	= false` into `show-tabs	= true
