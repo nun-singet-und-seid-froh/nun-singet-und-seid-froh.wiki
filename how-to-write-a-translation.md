@@ -35,8 +35,8 @@ To activate elastic tabstops, take the following steps:
 6. change the line `elastic-tabstops	= false` to `elastic-tabstops	= true`
 7. To make tabs`tops visible in the editor - which is very helpful for entering .ilf - change the line below from `show-tabs	= false` into `show-tabs	= true
 
-## an example of a interlinear translation
-The following example shows the interlinear translation of *In dulci jubilo*. The screenshot shows the file in an editor (CodeBrowser) using elastic tabstops.
+## an example of an .ilf
+The following example shows the ilf-file for a translation of the first stanza of *In dulci jubilo*. The screenshot below shows the file in an editor (CodeBrowser) using elastic tabstops.
 ```
 original german-latin normalsize
 german sans 
