@@ -1,6 +1,5 @@
 If you want to proofread a piece there are two possible scenarios with different implications on what you have to do:
-1. The piece is not published at www.nun-singet-und-seid-froh.info yet.
-2. The piece is already published at www.nun-singet-und-seid-froh.info.
+Scenario 1: The piece is not published at www.nun-singet-und-seid-froh.info yet. Scenario 2: The piece is already published at www.nun-singet-und-seid-froh.info.
 
 ## Case 1: The piece is not published at www.nun-singet-und-seid-froh.info yet
 In that case there is a branch for that piece on www.github.com/nun-singet-und-seid-froh. It is supposed to be named according to the pattern
