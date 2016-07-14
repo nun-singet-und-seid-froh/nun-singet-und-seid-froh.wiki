@@ -3,9 +3,9 @@ When we create a score of a new piece we want to use pre-defined *templates*. Te
 
 1. Templates make it easier to find errors in the input.
 
-2. Think of a musicologist interested in digital humanities who wants to use our to analyze some interesting features of christmas music. If our pieces are present in a standardized way with the standard used being defined by our templates, this will grant accessibility to computer-driven methods of investigation.
+2. Think of a musicologist interested in digital humanities who wants to use our edition to analyze some interesting features of christmas music. If our pieces are present in a standardized way with the standard used being defined by our templates, this will grant accessibility to computer-driven methods of investigation.
 
-3. If we want to change anything of our layout, we want to overwrite the in every file automatically. That's only possible when the data is uniformly and well structured.
+3. If we want to change anything of our layout, we want to overwrite the layout settings in every score automatically. That's only possible when the data is uniformly and well structured.
 
 4. Consequent use of templating will help migrating the edition into other electronic formats. Today, we are convinced that LilyPond and LaTex are the best languages to serve the aims of our edition. But there might be times when other software occurs, which is even better. In this possible very-long-term future scenario we will praise uniformity of our input for saving us a lifetime by enabling automatic processes of converting our pieces into the new format.
 
