@@ -3,7 +3,7 @@ Adding a new piece to the repository needs the following steps:
 0. Switch to branch master by typing ```git checkout master``` in a terminal. Update your master branch by typing ```git pull```
 1. **Create a new branch** for the piece by typing ```git checkout -b BRANCHNAME``` in a terminal. The branch shall be named scores/name_of_the_piece/composer, while composer is of the form surname,_prename. Only lowercase letters shall be used.
 2. **Create the directory** for the piece. The directory shall be located at ```scores/Name_of_the_Piece/Name_of_the_Piece_(SurnameOfComposer,_PrenameOfComposer)```
-3. **Chose the suitable template** from templates. If you do not know which template to choose, follow the guide [Which template shall I use?|Which template shall I use?]. Copy the template files into the directory of the piece you created in step 2
+3. **Choose the suitable template** from templates. If you do not know which template to choose, follow our https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/templating[templating guide]. Copy the template files into the directory of the piece you created in step 2
 4. **Enter** the lyrics, the voices and the meta-data of the piece following the corresponding conventions.
 5. When you are ready and think that your draft has reached a status that others should contribute (by proofreading, for example), commit your changes:
 * assure that you are in the branch of the piece you created in step 1 (by typing ```git status```). If that is the case, the files in the directory of the new piece are supposed to be listed in red.
