@@ -24,6 +24,8 @@ templates
   |-[SS][AA][TT][BB]  - *Four staffgroups, each with two staves (each staff containing one voice)*
   |-[SATB][SATB]      - *Two staffgroups with four staves (a piece with double-choir)*
 ```
+For an illustration look at the follwoing score based on the `[SS][AA][TT][BB]` template:
+![example of the [SS][AA][TT][BB] template](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/blob/master/tools/%5BSS%5D%5BAA%5D%5BTT%5D%5BBB%5D.png)
 
 C) The subdirectories on the second level are differentiating different types of templates. Up to now, there are two types of templates: `modern` and `mensural` templates. Maybe, further types might be added in the future.
 
@@ -31,3 +33,6 @@ The `mensural`-templates are used to create scores of pieces originally set in m
 
 1. The `mensural` templates have a so-called incipit showing the first notes of the piece in this mensural-notation.
 2. The barlines in `mensural` templates only occur in the lyrics and not in the staff -- since the concept of bars was inventended later, many music originally written in mensural notation is operating with a looser rhythmic structure, with notes often ringing across bar-borders (which actually didn't exist for the composer). So writing this music in modern notation (with barlines) would be a bit of a misleading anachronism. That's why we use a common compromise to print the barlines in the lyrics (for giving modern singers a well-known orientation), but not in the bars (to remind them of the original barless concept of music the composer used when he wrote the piece).
+
+This is an example of a score based on the `mensural` template:
+![example for a score based on the mensural template](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/blob/master/tools/mensural.png)
