@@ -7,7 +7,7 @@ When we create a score of a new piece we want to use pre-defined *templates*. Te
 
 3. If we want to change anything of our layout, we want to overwrite the layout settings in every score automatically. That's only possible when the data is uniformly and well structured.
 
-4. Consequent use of templating will help migrating the edition into other electronic formats. Today, we are convinced that LilyPond and LaTex are the best languages to serve the aims of our edition. But there might be times when other software occurs, which is even better. In this possible very-long-term future scenario we will praise uniformity of our input for saving us a lifetime by enabling automatic processes of converting our pieces into the new format.
+4. Consequent use of templating will help migrating the edition into other electronic formats. Today, we are convinced that LilyPond and LaTex are the best languages to serve the aims of our edition. But there might be times when other software occurs, which is even better. In this possible very-long-term future scenario we will praise uniformity of our input for saving us a lifetime of annoying work by enabling automatic processes of converting our pieces into the new format.
 
 # how to choose (find) the suiting template for your piece
 The templates are located in the `master`-branch in the root-directory `templates`. This directory is structured by sub-directories in up to 3 levels: 
