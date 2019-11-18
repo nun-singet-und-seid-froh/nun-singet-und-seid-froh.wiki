@@ -1,4 +1,4 @@
-This pages explains which programmes are needed to effectively contribute to nun-singet-und-seid-froh and how you can get and install them.
+This pages explains which programmes are needed to effectively contribute to nun-singet-und-seid-froh and how you can get and install them. All tools we use are free and open source.
 
 In the process from entering the notes into your computer to the publication of the sheet at www.nun-singet-und-seid-froh.info a few different programmes work together to make the job most convenient. A short description might give you a rough idea of this process and of the functions of each programme. Within the project there are a lot of different tasks to do, with different requirements in installed programmes and skills. If you are just beginning to contribute, it might be best to start with LilyPond, Frescobaldi and git.
 
