@@ -1,4 +1,4 @@
-Adding a new piece to the repository needs the following steps:
+After https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/installation-requirements[having installed the necessary tools], adding a new piece to the repository includes the following steps:
 
 0. Switch to branch master by typing ```git checkout master``` in a terminal. Update your master branch by typing ```git pull```
 1. **Create a new branch** for the piece by typing ```git checkout -b BRANCHNAME``` in a terminal. The branch shall be named scores/name_of_the_piece/composer, while composer is of the form surname,_prename. Only lowercase letters shall be used.
@@ -14,4 +14,4 @@ Adding a new piece to the repository needs the following steps:
 * push your commit to the remote repository by typing ```git push --set-upstream origin NAME-OF-THE-BRANCH```
 * (optionally) switch to master-branch: ```git checkout master```
 
-If you have questions concerning any of these steps, it's a good idea to consult the (git user manual)[https://git-scm.com/docs/user-manual.html]
+If you have questions concerning any of these steps, it's a good idea to consult the https://git-scm.com/docs/user-manual.html[git user manual]
