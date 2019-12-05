@@ -1,3 +1,5 @@
+_You can simply download the compiled version of any piece in this repository from https://nun-singet-und-seid-froh.info. So, compiling the edition on your own is not necessary in most cases. Normally, you would want to compile the edition on your own only if you have changed something. If this is because you found an erratum in the edition, or want to improve something, we will be very happy if you share the improvement and create a pull request._
+
 We have bundled the dependencies of the edition in a docker container. However you can install the dependencies separately, it might be most convenient to use the docker container:
 
 ## Prerequisites
