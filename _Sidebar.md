@@ -3,7 +3,7 @@
 **[FAQ](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/Frequently-Asked-Questions)**
 
 **Getting Started**
-+ [installation requirements](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/installation-requirements)
++ [installation and compilation](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/installation-and-compilation)
 + [how to add a new piece](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/how-to-add-a-new-piece)
 + [how to proofread a piece](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/how-to-proofread-a-piece)
 
