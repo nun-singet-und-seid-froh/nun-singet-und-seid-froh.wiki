@@ -13,4 +13,5 @@
 + [edition principles](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/blob/master/conventions/edition%20principles.md)
 + [how to write a translation](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/how-to-write-a-translation)
 + [the structure of the source code](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/the-structure-of-the-source-code)
++ [versioning the scores](https://github.com/nun-singet-und-seid-froh/nun-singet-und-seid-froh/wiki/revision-numbers-of-the-scores)
 
